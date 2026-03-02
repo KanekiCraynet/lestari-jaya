@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "PT Lestari Jaya Bangsa — Produk Herbal Terpercaya",
+    "description": "PT Lestari Jaya Bangsa adalah perusahaan yang bergerak di industri makanan herbal, menyediakan produk herbal berkualitas tinggi dengan sertifikasi BPOM dan Halal."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "products": "Produk",
+    "blog": "Blog",
+    "certifications": "Sertifikasi",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "title": "Herbal Berkualitas untuk Hidup Sehat",
+    "subtitle": "PT Lestari Jaya Bangsa menghadirkan produk herbal pilihan dengan standar kualitas tertinggi, tersertifikasi BPOM dan Halal MUI.",
+    "cta_products": "Lihat Produk",
+    "cta_contact": "Hubungi Kami"
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "description": "PT Lestari Jaya Bangsa adalah perusahaan yang berdedikasi pada pengembangan produk herbal berkualitas untuk masyarakat Indonesia."
+  },
+  "products": {
+    "title": "Produk Kami",
+    "view_detail": "Lihat Detail",
+    "buy_tokopedia": "Beli di Tokopedia",
+    "buy_shopee": "Beli di Shopee"
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "name": "Nama Lengkap",
+    "email": "Alamat Email",
+    "phone": "Nomor Telepon",
+    "subject": "Subjek",
+    "message": "Pesan",
+    "submit": "Kirim Pesan",
+    "success": "Pesan Anda berhasil dikirim!"
+  },
+  "footer": {
+    "copyright": "© {year} PT Lestari Jaya Bangsa. Seluruh hak cipta dilindungi.",
+    "tagline": "Herbal Berkualitas, Hidup Berkualitas"
+  }
+}

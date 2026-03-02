@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "PT Lestari Jaya Bangsa — Trusted Herbal Products",
+    "description": "PT Lestari Jaya Bangsa is a company in the herbal food industry, providing high-quality herbal products with BPOM and Halal certifications."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "blog": "Blog",
+    "certifications": "Certifications",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Quality Herbal for Healthy Living",
+    "subtitle": "PT Lestari Jaya Bangsa presents selected herbal products with the highest quality standards, BPOM and Halal MUI certified.",
+    "cta_products": "View Products",
+    "cta_contact": "Contact Us"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "PT Lestari Jaya Bangsa is a company dedicated to developing quality herbal products for the Indonesian community."
+  },
+  "products": {
+    "title": "Our Products",
+    "view_detail": "View Detail",
+    "buy_tokopedia": "Buy on Tokopedia",
+    "buy_shopee": "Buy on Shopee"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send Message",
+    "success": "Your message has been sent successfully!"
+  },
+  "footer": {
+    "copyright": "© {year} PT Lestari Jaya Bangsa. All rights reserved.",
+    "tagline": "Quality Herbal, Quality Life"
+  }
+}
