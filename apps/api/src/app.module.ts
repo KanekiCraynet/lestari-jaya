@@ -2,10 +2,11 @@ import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { ThrottlerModule } from '@nestjs/throttler';
 
-import { AuthModule } from './auth/auth.module';
 import { ArticlesModule } from './articles/articles.module';
+import { AuthModule } from './auth/auth.module';
 import { CertificationsModule } from './certifications/certifications.module';
 import { EmailModule } from './email/email.module';
+import { HealthModule } from './health/health.module';
 import { InquiriesModule } from './inquiries/inquiries.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { ProductsModule } from './products/products.module';
@@ -27,6 +28,7 @@ import { UploadsModule } from './uploads/uploads.module';
 
     // ── Feature Modules ──────────────────────────────────────────────────────
     PrismaModule,
+    HealthModule,
     AuthModule,
     ProductsModule,
     ArticlesModule,
