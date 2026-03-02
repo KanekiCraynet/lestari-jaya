@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 
 export default function HomePage() {
@@ -12,18 +13,18 @@ export default function HomePage() {
         </h1>
         <p className="mb-10 max-w-2xl text-lg text-gray-600 sm:text-xl">{t('subtitle')}</p>
         <div className="flex flex-col gap-4 sm:flex-row">
-          <a
+          <Link
             href="/products"
             className="bg-brand-600 hover:bg-brand-700 inline-flex items-center justify-center rounded-lg px-8 py-3 text-base font-medium text-white shadow-lg transition-colors"
           >
             {t('cta_products')}
-          </a>
-          <a
+          </Link>
+          <Link
             href="/contact"
             className="border-brand-600 text-brand-600 hover:bg-brand-50 inline-flex items-center justify-center rounded-lg border bg-white px-8 py-3 text-base font-medium shadow-sm transition-colors"
           >
             {t('cta_contact')}
-          </a>
+          </Link>
         </div>
       </section>
     </main>
