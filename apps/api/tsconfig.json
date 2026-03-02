@@ -1,5 +1,5 @@
 {
-  "extends": "@ljb/config/typescript/nestjs",
+  "extends": "../../packages/config/typescript/nestjs.json",
   "compilerOptions": {
     "baseUrl": "./",
     "paths": {

@@ -1,4 +1,5 @@
-import type { InquiryStatus, Locale } from './common';
+import type { Locale } from './common';
+import type { InquiryStatus } from './models';
 
 // ─── Auth ─────────────────────────────────────────────────────────────────────
 
