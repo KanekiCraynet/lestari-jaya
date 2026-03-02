@@ -1,0 +1,49 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules
+.pnpm-store
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+dist
+.next
+.turbo
+*.tsbuildinfo
+
+# ── Git ───────────────────────────────────────────────────────────────────────
+.git
+.gitignore
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Apps not needed for API build ─────────────────────────────────────────────
+apps/web
+apps/admin
+
+# ── IDE & OS ──────────────────────────────────────────────────────────────────
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── CI/CD & Docs ──────────────────────────────────────────────────────────────
+.github
+*.md
+!apps/api/prisma/*.md
+LICENSE
+
+# ── Testing & Coverage ───────────────────────────────────────────────────────
+coverage
+.nyc_output
+test
+*.spec.ts
+*.test.ts
+jest.config.*
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+Dockerfile
+docker-compose*.yml
+.dockerignore

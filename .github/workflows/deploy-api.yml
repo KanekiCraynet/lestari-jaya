@@ -1,4 +1,4 @@
-name: Deploy API to Railway
+name: Deploy API to Northflank
 
 on:
   push:
@@ -33,15 +33,25 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Install Railway CLI
-        run: npm install -g @railway/cli
-
       - name: Run Prisma migration (production)
         run: pnpm --filter @ljb/api prisma:migrate:prod
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
-      - name: Deploy to Railway
-        run: railway up --service ljb-api --detach
-        env:
-          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+      - name: Trigger Northflank build
+        run: |
+          HTTP_STATUS=$(curl -s -o /tmp/nf-response.json -w "%{http_code}" \
+            -X POST \
+            "https://api.northflank.com/v1/projects/${{ secrets.NORTHFLANK_PROJECT_ID }}/services/${{ secrets.NORTHFLANK_SERVICE_ID }}/build" \
+            -H "Authorization: Bearer ${{ secrets.NORTHFLANK_API_TOKEN }}" \
+            -H "Content-Type: application/json")
+
+          echo "HTTP Status: $HTTP_STATUS"
+          cat /tmp/nf-response.json
+
+          if [ "$HTTP_STATUS" -lt 200 ] || [ "$HTTP_STATUS" -ge 300 ]; then
+            echo "::error::Northflank build trigger failed with HTTP $HTTP_STATUS"
+            exit 1
+          fi
+
+          echo "Northflank build triggered successfully"
